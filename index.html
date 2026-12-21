@@ -490,7 +490,7 @@ iconLayer.appendChild(flake);
 }
 function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;if(fallingIcons.length)positionFallingIcons();}
 size();makeFallingIcons();makeSnowflakes();addEventListener("resize",size);
-var lastFrame=0,frameStep=1000/24;
+var lastFrame=0,frameStep=1000/60;
 function tick(now){
 if(document.hidden)return;
 if(now-lastFrame<frameStep){requestAnimationFrame(tick);return;}
